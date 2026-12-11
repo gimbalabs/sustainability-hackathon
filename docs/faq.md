@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-The Sustainability Hackathon website has a short FAQ; **this repository is the source of truth** for fuller explanations and clarifications. See [Rules](rules.md), [Sustainability Pie Rules](rules/sustainability-pie-rules.md), [Registration](registration.md), [Rewards](rewards.md), and [Verification](verification.md).
+The Sustainability Hackathon website has a short FAQ; **this repository is the source of truth** for fuller explanations and clarifications. See [Rules](rules.md), [Rules](rules/rules.md), [Registration](registration.md), [Rewards](rewards.md), and [Verification](verification.md).
 
 ## About Taking Part
 

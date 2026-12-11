@@ -14,8 +14,7 @@ A six-month Gimbalabs initiative to help people make existing businesses, produc
 
 - [Overview](docs/overview.md)
 - [Timeline](docs/timeline.md)
-- [Participation Rules](docs/rules/participation-rules.md)
-- [Sustainability Pie Rules](docs/rules/sustainability-pie-rules.md)
+- [Participation Rules](docs/rules.md)
 - [Rewards](docs/rewards.md)
 - [Registration](docs/registration.md)
 - [Verification](docs/verification.md)
