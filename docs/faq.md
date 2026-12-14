@@ -3,6 +3,8 @@
 The Sustainability Hackathon website has a short FAQ; **this repository is the source of truth** for fuller explanations and clarifications. See [Rules](rules.md), [Rules](rules/rules.md), [Registration](registration.md), [Rewards](rewards.md), and [Verification](verification.md).
 
 ## About Taking Part
+### When can I join or register to participate?
+Registration is open from January through March, provided the maximum capacity of 30 participating teams has not been reached.
 
 ### Do I need to start a new business?
 
