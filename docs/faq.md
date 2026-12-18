@@ -1,10 +1,10 @@
 # Frequently Asked Questions
 
-The Sustainability Hackathon website has a short FAQ; **this repository is the source of truth** for fuller explanations and clarifications. See [Rules](rules.md), [Rules](rules/rules.md), [Registration](registration.md), [Rewards](rewards.md), and [Verification](verification.md).
+The [official Sustainability Hackathon website](https://www.gimbalabs.com/sustainabilityhackathon) has a short FAQ. This repository is the source of truth for the [Rules](rules.md), [Registration](registration.md), [Rewards](rewards.md), and [Verification](verification.md).
 
 ## About Taking Part
 ### When can I join or register to participate?
-Registration is open from January through March, provided the maximum capacity of 30 participating teams has not been reached.
+Registration is open through March 2027 or until the capacity of 30 teams is reached.
 
 ### Do I need to start a new business?
 
@@ -18,13 +18,13 @@ No. The hackathon is open to a broad range of activities and industries. A softw
 
 Yes. You can participate individually or as a team.
 
-### Do I need to have participated in Piece of Pie?
+### Do I need to have participated in the Piece of Pie Hackathon?
 
-No. The Sustainability Hackathon welcomes people with existing activities whether or not they participated in Piece of Pie.
+No. The Sustainability Hackathon is open to newcomers.
 
 ### Can I bring more than one project?
 
-Yes. Participants may currently enter up to three projects. Each project needs its own intake and must meet applicable requirements.
+Yes. Participants may enter up to three projects. Each project needs its own intake and must meet applicable requirements.
 
 ### How many teams can participate?
 
@@ -32,7 +32,7 @@ The cohort supports up to 30 active teams. **TO CONFIRM:** waitlist and replacem
 
 ### Can I join after the hackathon starts?
 
-**TO CONFIRM:** late enrollment rules and deadlines. The shared program is planned for January–June; verification still requires two consecutive months.
+Yes, while registration is open. The season runs from January through June 2027, and verification requires two consecutive months. **TO CONFIRM:** how monthly updates apply to participants who join after the season starts.
 
 ### Can I change teams or team members?
 
@@ -43,6 +43,10 @@ The intent is to allow team changes, but **TO CONFIRM:** how changes are registe
 ### Does everyone have the same sustainability target?
 
 No. Your sustainability target is based on your activity's needs and agreed during intake.
+
+### How do I prepare a sustainability target for intake?
+
+Use the [Sustainability Worksheet](https://gimbalabs.github.io/sustainability-hackathon/worksheet/) to estimate monthly operating and compensation costs and prepare a proposed target.
 
 ### What is Minimum Viable Sustainability?
 
@@ -72,7 +76,7 @@ Cohort meetings take place every two weeks. Participants must attend at least tw
 
 ### Where do we communicate?
 
-The website currently refers to a shared Slack community; **TO CONFIRM:** final platform, link, and onboarding procedure.
+Use Discord for conversation and the private Reddit community for discussion. You’ll receive access during onboarding.
 
 ### Where should I publish my monthly blog posts?
 
@@ -102,7 +106,7 @@ Meet your agreed sustainability target for two consecutive months, fulfill appli
 
 ### How much is the reward?
 
-The website advertises **2,000 ADA** for qualifying projects, subject to successful verification and available funds. See [Rewards](rewards.md).
+The reward is **2,000 ADA per qualifying project**, subject to successful verification and available funds. See [Rewards](rewards.md).
 
 ### What evidence do I need to provide?
 
@@ -118,7 +122,7 @@ No. Rewards depend on successful verification, fulfillment of requirements, and 
 
 ### Do I need a working product to qualify for rewards?
 
-**TO CONFIRM:** earlier planning distinguished participation from reward qualification for working products; the current website welcomes existing non-software activities. The repository must clarify the rule before applying it.
+**TO CONFIRM:** whether reward eligibility includes a working-product requirement and how any such requirement would apply to non-software activities.
 
 ### How are rewards allocated if the fund is nearly empty?
 

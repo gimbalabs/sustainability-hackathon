@@ -1,8 +1,8 @@
 # Rewards
 
-A project that meets its agreed financial sustainability target for **two consecutive months**, completes the applicable program requirements, and passes verification is eligible for **2,000 ADA**.
+A project that meets its agreed financial sustainability target for **two consecutive months**, completes the applicable program requirements, and passes verification is eligible for a reward of **2,000 ADA per qualifying project**.
 
-This is a **qualification reward**, not a judged ranking of business ideas. **Rewards are not guaranteed** and are issued after successful verification **while funds last**.
+Projects qualify by meeting the published requirements. Rewards are issued after successful verification **while funds last**.
 
 ## Requirements at a Glance
 
@@ -17,14 +17,14 @@ See the [Rules](rules.md) for qualification details and [Verification](verificat
 
 ## Administration and Funding
 
-Early planning considered a **10,000 ADA reward pool** and separate **6,000 ADA administration budget** (16,000 ADA total). Those are **planning figures, not a confirmed public payout commitment**; the current website states **2,000 ADA per qualifying project, while funds last**. Sponsor contributions and the final reward pool remain **TO CONFIRM**.
+**Publication review needed.** The proposed **10,000 ADA reward pool** and **6,000 ADA administration budget** (16,000 ADA total) are internal budget planning figures. Confirm whether these figures belong in the public handbook. Sponsor contributions and the final reward pool remain **TO CONFIRM**.
 
 ## Open Decisions
 
 - Final funded amount and number of available 2,000 ADA rewards.
 - How claims are ordered when funds are limited (including simultaneous applications).
-- Whether the reward is per project or per team member (this draft assumes **per project**).
 - How new sponsor funds affect availability, rounding, payment wallet details, and payout timing.
+- Earlier planning raised possible per-member rewards for teams. The published amount is per qualifying project. How teams receive payment remains open.
 - Appeals or reconsideration of a verification decision.
 
-Do not infer that every eligible project is guaranteed payment. Public updates to this policy should be recorded in this repository.
+Public updates to this policy should be recorded in this repository.

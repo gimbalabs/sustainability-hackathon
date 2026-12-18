@@ -12,18 +12,19 @@ To provide open, replicable safe spaces to learn, to explore, and to empower ind
 
 ## Format
 
-- Six-month cohort, currently planned for **January–June 2027** (dates to confirm).
-- Up to **30 active teams**; individuals or teams may participate.
+- Six-month cohort running **January–June 2027**.
+- Registration is open through **March 2027** or until the capacity of **30 teams** is reached. Individuals or teams may participate.
 - Each participant may enter up to **three projects**, each with its own intake and requirements.
 - An intake interview establishes each project's measurable sustainability target.
 - Cohort meetings happen every two weeks; each participant must attend **at least two**.
+- The cohort uses **Discord** for conversation and a **private Reddit community** for discussion.
 - A **monthly public blog post and related social update** document experiments and learning.
 - A final post or report is required even if the financial goal is not reached.
 - A qualifying project demonstrates its goal for **two consecutive months** and passes verification.
 
 ## Minimum Viable Sustainability
 
-The aim is **not necessarily maximum revenue**. It is to understand what is needed to continue: operating costs, equipment, team contributions, personal income, or another measurable need. Each project agrees on a target during intake.
+The goal reflects what the activity needs to continue, such as operating costs, equipment, team contributions, or personal income. Use the [Sustainability Worksheet](https://gimbalabs.github.io/sustainability-hackathon/worksheet/) to estimate monthly costs and prepare a proposed target. Each project agrees on its target during intake.
 
 Participants are free to choose their own business model and method. We encourage exploration, feedback, iteration, and responsible pivots rather than a prescribed curriculum.
 

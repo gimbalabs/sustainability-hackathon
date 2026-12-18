@@ -1,5 +1,7 @@
 # 🥧 Piece of Pie Hackathon— Weekly Update
 
+*Archived update from the 2026 Piece of Pie Hackathon.*
+
 ---
 
 ## 🧭 State of the Hackathon

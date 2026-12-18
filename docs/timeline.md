@@ -1,8 +1,8 @@
 # Timeline
 
-## Working Schedule
+## Season Schedule
 
-**January–June 2027** is the six-month season described on the website. Specific start, enrollment, and closing dates are **TO CONFIRM**. The shared calendar is a rhythm, not a mandatory sequence of business-development steps.
+The six-month season runs from **January through June 2027**. Registration is open through **March 2027** or until the capacity of **30 teams** is reached. See [Registration](registration.md) for intake and onboarding.
 
 | Phase | Suggested focus | Shared activities |
 | --- | --- | --- |
@@ -13,7 +13,7 @@
 | May — Demonstrate | Work toward repeatable results | Monthly update; possible second qualifying month |
 | June — Reflect | Verify outcomes and document lessons | Final report, verification, cohort reflection |
 
-**This table is an optional guide, not a required curriculum.** Participants can qualify earlier if they meet their agreed target for two consecutive months and satisfy the requirements.
+The table suggests one way to plan the season. Participants can qualify earlier if they meet their agreed target for two consecutive months and satisfy the requirements.
 
 ## Rhythm Throughout the Season
 
@@ -25,8 +25,7 @@
 
 ## Dates and Enrollment
 
-- Registration opening/closing dates: **TO CONFIRM**.
-- Process for participants joining after January: **TO CONFIRM**.
-- Verification and payout deadlines: **TO CONFIRM**.
+- **TO CONFIRM:** Exact season start and end dates, and onboarding and update schedules for participants who join after the season starts.
+- **TO CONFIRM:** Verification and payout deadlines, including when a final report is due if a project requests verification before the end of the season.
 
-See [Registration](registration.md) and [Rules](rules.md).
+See [Rules](rules.md) and [Verification](verification.md).

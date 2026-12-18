@@ -1,43 +1,79 @@
 # Sustainability Hackathon
 
-**What if your project can pay for itself?**
+**What does it take to keep going?**
 
-A six-month Gimbalabs initiative to help people make existing businesses, products, services, and activities financially sustainable.
+A Gimbalabs initiative to help independent builders and teams make their existing projects, products, services, and businesses financially sustainable.
 
-- **Season:** January–June 2027 (working schedule; confirm dates)
-- **Status:** Preparing for launch
-- **Capacity:** Up to 30 active teams
+Move beyond building a product and explore what it takes to build a sustainable business around it.
+
+- **Season:** January–June 2027
+- **Registration:** Open through March 2027 or until capacity is reached (30 teams)
 - **Reward:** 2,000 ADA per qualifying project, while funds last
-- **Official website:** https://www.gimbalabs.com/sustainabilityhackathon
 
-## Start Here
+## Get Started
 
-- [Overview](docs/overview.md)
-- [Timeline](docs/timeline.md)
-- [Participation Rules](docs/rules.md)
-- [Rewards](docs/rewards.md)
-- [Registration](docs/registration.md)
-- [Verification](docs/verification.md)
-- [FAQ](docs/faq.md)
-- [Monthly Update Template](docs/templates/monthly-update.md)
-- [Final Report Template](docs/templates/final-report.md)
+- [Visit the Sustainability Hackathon website and register](https://www.gimbalabs.com/sustainabilityhackathon)
+- [Use the Sustainability Worksheet to calculate your goal](#sustainability-worksheet)
+- Complete your intake interview.
+- Join the community and start experimenting.
 
-## Quick Summary
+## How It Works
 
-Bring an existing activity, agree on a measurable sustainability target at intake, and try different approaches to supporting your work. Share a public monthly blog post and related social update, participate in the community, and report on what you learn. A substantial pivot requires a new intake interview.
+Bring an existing project or activity that you want to make financially sustainable.
 
-To qualify for the **Sustainability Pie**, a project must meet its agreed target for **two consecutive months**, satisfy the participation requirements, and pass private evidence verification.
+Establish a monthly sustainability goal based on your operating costs and human costs. Explore different business models, experiment with approaches to generating revenue, and learn alongside other participants.
 
-The hackathon is about experiments and learning, not judges ranking winners. There is no required business framework or technology stack.
+Attend at least two of the biweekly cohort meetings and document your progress through monthly public blog posts and corresponding social media updates. Submit a final blog post or report at the end of the hackathon.
 
-## Source of Truth
+Projects that achieve their agreed sustainability target for two consecutive months, fulfill the participation requirements, and pass verification are eligible for a reward, while funds last.
 
-This repository is the authoritative public handbook. The website provides a shorter introduction. Where there is a conflict, the latest approved rules in this repository take precedence. Open a GitHub Issue to request a clarification. Rules are evolving during preparation; see `DRAFT / TO CONFIRM` notes in individual documents.
+This is not a competition in which judges rank projects. Participants define their own goals, choose their own approaches, and learn from their experiments.
 
-## Official Communications
+## Sustainability Worksheet
 
-- [Website](https://www.gimbalabs.com/sustainabilityhackathon)
-- Cohort community: see [Registration](docs/registration.md) (platform and link to confirm)
-- [GitHub Issues](../../issues) for handbook questions or correction requests
+Use the free [Sustainability Worksheet](https://gimbalabs.github.io/sustainability-hackathon/worksheet/) to:
 
-Do **not** publish personal financial records, intake recordings, or private verification evidence to this public repository.
+- Calculate your monthly operating costs.
+- Explore your personal and team compensation needs.
+- Establish a monthly sustainability goal.
+- Prepare answers for registration and your intake interview.
+
+Your financial data stays in your browser. You can export and save your worksheet at any time.
+
+## Participant Handbook
+
+- [Overview](https://github.com/gimbalabs/sustainability-hackathon/blob/main/docs/overview.md)
+- [Timeline](https://github.com/gimbalabs/sustainability-hackathon/blob/main/docs/timeline.md)
+- [Participation Rules](https://github.com/gimbalabs/sustainability-hackathon/blob/main/docs/rules.md)
+- [Rewards](https://github.com/gimbalabs/sustainability-hackathon/blob/main/docs/rewards.md)
+- [Registration](https://github.com/gimbalabs/sustainability-hackathon/blob/main/docs/registration.md)
+- [Verification](https://github.com/gimbalabs/sustainability-hackathon/blob/main/docs/verification.md)
+- [Frequently Asked Questions](https://github.com/gimbalabs/sustainability-hackathon/blob/main/docs/faq.md)
+
+### Resources and Templates
+
+- [Monthly Update Template](https://github.com/gimbalabs/sustainability-hackathon/blob/main/docs/templates/monthly-update.md)
+- [Final Report Template](https://github.com/gimbalabs/sustainability-hackathon/blob/main/docs/templates/final-report.md)
+
+## Community
+
+The Sustainability Hackathon provides a shared environment for experimentation, discussion, collaboration, and peer support.
+
+- Biweekly cohort meetings
+- Discord for conversation
+- Private Reddit community for ongoing discussion
+- Monthly participant updates
+
+Community access and meeting information are provided during onboarding.
+
+## Questions and Contributions
+
+This repository maintains the official participant handbook, rules, resources, and tools for the Sustainability Hackathon.
+
+Use [GitHub Issues](https://github.com/gimbalabs/sustainability-hackathon/issues) to ask questions, suggest improvements, or request clarification.
+
+Do not publish private financial records, intake recordings, or verification evidence in this public repository.
+
+---
+
+[An initiative by Gimbalabs](https://www.gimbalabs.com/)

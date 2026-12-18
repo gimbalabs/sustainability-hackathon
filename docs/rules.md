@@ -58,7 +58,7 @@ Cohort meetings take place once every two weeks.
 
 Participants must attend at least two cohort meetings during the hackathon.
 
-Participants are encouraged to use the shared community spaces to:
+Participants are encouraged to use Discord for conversation and the private Reddit community for discussion. Use these spaces to:
 
 - Ask questions and seek feedback.
 - Share resources and experiences.
@@ -97,7 +97,7 @@ See the [Final Report Template](templates/final-report.md) for optional guidance
 
 ## Reward Eligibility
 
-Participants who successfully demonstrate financial sustainability and satisfy the applicable program requirements are eligible for a reward of 2,000 ADA, subject to the availability of funds.
+The reward is 2,000 ADA per qualifying project, subject to the availability of funds. To qualify, projects must demonstrate financial sustainability and satisfy the applicable program requirements.
 
 ### 9. Establish a Sustainability Target
 

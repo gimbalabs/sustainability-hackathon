@@ -47,4 +47,5 @@ Evidence must be sufficient to verify **both consecutive months**, with the same
 - Required evidence format, checklist, and secure submission mechanism.
 - What happens with disputed or ambiguous evidence.
 - How to handle revised targets or two-month windows across pivots.
-- Verification deadline, queue order, appeals, payout instructions, and record retention.
+- Verification deadline and final report timing for projects that request verification before the end of the season.
+- Queue order, appeals, payout instructions, and record retention.
