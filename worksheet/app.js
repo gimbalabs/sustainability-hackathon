@@ -17,7 +17,55 @@ function field(label,control,cls){const l=el('label',undefined,cls);l.append(el(
 function renderRows(k){const root=$(k);root.replaceChildren();state[k].forEach((r,i)=>{const wrap=el('div',undefined,'entry'+(k==='team'?' team':''));const name=el('input');name.value=r.name;name.placeholder=k==='team'?'Name or role':'Expense';name.addEventListener('input',()=>{r.name=name.value;update();});const amount=el('input');amount.type='number';amount.min='0';amount.step='any';amount.value=r.amount;amount.addEventListener('input',()=>{r.amount=amount.value;update();});const remove=el('button','×','remove');remove.setAttribute('aria-label',`Remove row ${i+1}`);remove.onclick=()=>{state[k].splice(i,1);renderRows(k);update();};wrap.append(field(k==='team'?'Contributor':'Expense',name,'name'),field('Amount',amount,'amount'));if(k!=='team'){const period=el('select');for(const [v,t] of [['monthly','Monthly'],['annual','Yearly']]){const o=el('option',t);o.value=v;period.append(o);}period.value=r.period;period.onchange=()=>{r.period=period.value;update();};wrap.append(field('Frequency',period,'period'));}wrap.append(remove);root.append(wrap);});}
 function calculate(){const op=sum(state.ops),life=sum(state.living),guided=life*state.pct/100,own=state.mode==='guided'?guided:n(state.direct),human=own+sum(state.team),target=op+human;const opC=state.ops.reduce((a,r)=>a+cents(monthly(r)),0),humanC=cents(human),targetC=opC+humanC;return {op,life,guided,own,human,target,opC,humanC,targetC};}
 const headings=['Current monthly revenue','Monthly operating costs','Monthly human costs','Monthly sustainability goal'];let answers=[];
-function update(){const c=calculate();const inputs=[state.revenue,state.direct,...['ops','living','team'].flatMap(k=>state[k].map(r=>r.amount))];const valid=validFx()&&inputs.every(validAmount)&&Number.isFinite(c.target)&&Number.isFinite(c.targetC);$('fx').hidden=state.currency==='USD';$('directWrap').hidden=state.mode==='guided';$('pctLabel').textContent=state.pct+'%';$('lifeTotal').textContent=money(c.life);$('guidedTotal').textContent=money(c.guided);$('opBadge').textContent=money(c.op);$('humanBadge').textContent=money(c.human);$('target').textContent=valid?dollars(c.targetC):'—';$('localTarget').textContent=money(c.target)+' / month';$('opBar').style.width=(c.target>0?c.op/c.target*100:0)+'%';$('humanBar').style.width=(c.target>0?c.human/c.target*100:0)+'%';$('error').textContent=valid?'':'Enter nonnegative amounts and a valid positive exchange rate.';const totals=[['Operating costs',valid?dollars(c.opC):'—'],['Human costs',valid?dollars(c.humanC):'—'],['Annual equivalent',valid?dollars(c.targetC*12):'—'],['Current revenue',valid?dollars(cents(n(state.revenue))):'—'],['Additional revenue needed',valid?dollars(Math.max(0,c.targetC-cents(n(state.revenue)))):'—'],['Target covered',c.target>0?Math.round(n(state.revenue)/c.target*100)+'%':'—']];$('totals').replaceChildren(...totals.map(([a,b])=>{const d=el('div');d.append(el('dt',a),el('dd',b));return d;}));answers=valid?[plain(cents(n(state.revenue))),state.ops.filter(r=>r.name.trim()||n(r.amount)).map(r=>`${r.name.trim().replace(/[\r\n]+/g,' ')||'Expense'}: $${plain(cents(monthly(r)))}`).join('\n')||'None: $0.00',plain(c.humanC),plain(c.targetC)]:['—','—','—','—'];$('answers').replaceChildren(...headings.map((h,i)=>{const d=el('div',undefined,'answer'),top=el('header'),b=el('button','Copy');b.disabled=!valid;b.setAttribute('aria-label','Copy '+h);b.onclick=()=>copy(answers[i]);top.append(el('strong',h+(i<3?' *':'')),b);d.append(top,el('pre',answers[i]));return d;}));$('copyAll').disabled=!valid;save();}
+function update() {
+  const c=calculate();
+  const inputs=[state.revenue,state.direct,...['ops','living','team'].flatMap(k=>state[k].map(r=>r.amount))];
+  const valid=validFx()&&inputs.every(validAmount)&&Number.isFinite(c.target)&&Number.isFinite(c.targetC);
+  const isUsd = state.currency === 'USD';
+  $('fx').hidden = isUsd;
+  if (!isUsd) {
+    const lookup = $('fxLookup');
+    lookup.href = 'https://www.xe.com/currencyconverter/convert/?Amount=1&From=USD&To=' + state.currency;
+    lookup.textContent = 'Look up USD to ' + state.currency + ' exchange rate.';
+  }
+  $('directWrap').hidden=state.mode==='guided';
+  $('pctLabel').textContent=state.pct+'%';
+  $('lifeTotal').textContent=money(c.life);
+  $('guidedTotal').textContent=money(c.guided);
+  $('opBadge').textContent=money(c.op);
+  $('humanBadge').textContent=money(c.human);
+  $('target').textContent=valid?dollars(c.targetC):'—';
+  $('localTarget').textContent=money(c.target)+' / month';
+  $('opBar').style.width=(c.target>0?c.op/c.target*100:0)+'%';
+  $('humanBar').style.width=(c.target>0?c.human/c.target*100:0)+'%';
+  $('error').textContent=valid?'':'Enter nonnegative amounts and a valid positive exchange rate.';
+  const annualTargetC = c.targetC * 12;
+  const totals = [
+    ['Monthly operating costs', valid ? dollars(c.opC) : '—'],
+    ['Monthly human costs', valid ? dollars(c.humanC) : '—'],
+    ['Annual sustainability target', valid ? dollars(annualTargetC) : '—'],
+    ['Current monthly revenue', valid ? dollars(cents(n(state.revenue))) : '—'],
+    [
+      'Additional monthly revenue needed',
+      valid ? dollars(Math.max(0, c.targetC - cents(n(state.revenue)))) : '—',
+      'How much more your project needs to earn each month to reach your sustainability goal.',
+    ],
+    ['Target covered', c.target > 0 ? Math.round(n(state.revenue) / c.target * 100) + '%' : '—'],
+  ];
+  $('totals').replaceChildren(...totals.map(([label, value, note]) => {
+    const group = el('div');
+    group.append(el('dt', label), el('dd', value));
+    if (note) {
+      group.className = 'total-with-note';
+      group.append(el('dd', note, 'hint'));
+    }
+    return group;
+  }));
+  answers=valid?[plain(cents(n(state.revenue))),state.ops.filter(r=>r.name.trim()||n(r.amount)).map(r=>`${r.name.trim().replace(/[\r\n]+/g,' ')||'Expense'}: $${plain(cents(monthly(r)))}`).join('\n')||'None: $0.00',plain(c.humanC),plain(c.targetC)]:['—','—','—','—'];
+  $('answers').replaceChildren(...headings.map((h,i)=>{const d=el('div',undefined,'answer'),top=el('header'),b=el('button','Copy');b.disabled=!valid;b.setAttribute('aria-label','Copy '+h);b.onclick=()=>copy(answers[i]);top.append(el('strong',h+(i<3?' *':'')),b);d.append(top,el('pre',answers[i]));return d;}));
+  $('copyAll').disabled=!valid;
+  save();
+}
 function hydrate(){for(const k of ['project','currency','rate','date','revenue','mode','direct','pct'])$(k).value=state[k];for(const k of ['ops','living','team'])renderRows(k);update();}
 async function copy(t){try{await navigator.clipboard.writeText(t);status('Copied');}catch(e){const a=el('textarea');a.value=t;document.body.append(a);a.select();try{if(!document.execCommand('copy'))throw Error();status('Copied');}catch{status('Copy manually from the selected text.');return;}a.remove();}}
 function download(name,text,type){const url=URL.createObjectURL(new Blob([text],{type})),a=el('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
